@@ -4,7 +4,7 @@ mixin navItem(link, text, icon, active)
     li(class=`${active ? 'side-nav--active' : ''}`)
         a(href=`${link}`)
             svg
-                use(xlink:href=`img/icons.svg#icon-${icon}`)
+                use(xlink:href=`/img/icons.svg#icon-${icon}`)
             | #{text}
 
 block content 
@@ -33,7 +33,7 @@ block content
 
             .user-view__content
                 svg.menu__btn
-                    use(xlink:href=`img/icons.svg#icon-menu`)
+                    use(xlink:href=`/img/icons.svg#icon-menu`)
                 
                 .user-view__form-container
                     h2.heading-secondary.ma-bt-md Your account settings
